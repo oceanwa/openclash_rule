@@ -9,9 +9,16 @@ DOMAIN-SUFFIX,folivora.ai
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,v2rayssr.com/
+DOMAIN-SUFFIX,v2rayssr.com
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,redd.it
+DOMAIN-SUFFIX,redditmedia.com
+DOMAIN-SUFFIX,redditstatic.com
+DOMAIN-SUFFIX,redditmail.com
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,1e100
+DOMAIN-KEYWORD,reddit
 
 # IP段匹配
 IP-CIDR,142.171.133.131/32,no-resolve
